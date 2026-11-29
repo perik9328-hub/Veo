@@ -1,0 +1,8 @@
+{
+  "name": "LayarLoka — Auto Translate Lintas Aplikasi",
+  "description": "Aplikasi auto-translate real-time untuk menerjemahkan teks dari aplikasi lain melalui tangkap layar pilih area, jendela mengambang Picture-in-Picture, pemantau clipboard, dan ekstensi browser.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
